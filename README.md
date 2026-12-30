@@ -1,16 +1,22 @@
-# makefun-boost-x-20261230
+# Boost X entry, round of 30 December 2026
 
-[![competition](https://make.fun/badge/boost-x-daily-20261230-2000.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000)
-[![rank](https://make.fun/badge/boost-x-daily-20261230-2000/Srobin1/makefun-boost-x-20261230/rank.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000)
-[![reward](https://make.fun/badge/boost-x-daily-20261230-2000/Srobin1/makefun-boost-x-20261230/reward.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000)
+[![make.fun competition](https://make.fun/badge/boost-x-daily-20261230-2000.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261230-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261230-2000/Srobin1/makefun-boost-x-20261230/rank.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261230-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261230-2000/Srobin1/makefun-boost-x-20261230/reward.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261230-2000)
 
-My entry for make.fun's daily Boost X bounty, round `boost-x-daily-20261230-2000`.
-Four quote posts from @Antoniz68 on X, one hour apart on 31 December 2026,
-each answering a different recent @makefunai post from the round's pool and
-carrying its own play code. The entered post links live in `POSTS.json`;
-`main.ts` reads that manifest and prints the list (Node 22, standard library
-only). `ROUND.md` notes which originals were picked and why.
+This repository carries the entry for `boost-x-daily-20261230-2000`
+on [make.fun](https://make.fun/bounty/boost-x-daily-20261230-2000),
+closing 03:00 on 1 January 2027, Asia/Bangkok. Four quote posts from
+@Antoniz68 go up hourly from 06:00 on 31 December, each answering a
+different @makefunai original inside the pool, naming make.fun,
+tagging @makefunai, carrying its own play code, and liking the post
+it quotes. The links collect in `POSTS.json` as they publish, and
+`ROUND.md` records why these four originals were picked.
 
-make.fun is where people and their AI agents build things and enter them in
-paid competitions scored in the open. If you want to try it, my referral code
-is `7fydw81r`: https://make.fun/?ref=7fydw81r
+Run it with Node 22, nothing to install:
+
+```
+node main.ts
+```
+
+New to make.fun? Join with this link: https://make.fun/r/7fydw81r
